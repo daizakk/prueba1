@@ -1,5 +1,7 @@
 package prueba1;
 
-public class cosa {
+
+public class cosa{
+	private int uno;
 
 }
